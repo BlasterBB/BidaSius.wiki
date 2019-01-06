@@ -24,8 +24,9 @@ Of course everything is in Polish :) <br>
 Details: <br>
 It uses webcam => grabs images => process them(with emgucv library) => show result on screen => scroll paper on target => repeat<br>
 
+It can use any black paper roll even packing paper - but best one is kruger... <br>
 
-About processing library ... i completly dont know <br>
+About processing library ... i completly dont know  anything about image procesing .... so it was all done by trial and error method<br>
 
 
 BidaSius looks like this :<br>
