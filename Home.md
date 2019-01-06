@@ -1,41 +1,41 @@
 BidaSius
 
 I'm training ISSF 10m air pistol and i train at home - so mostly after 10shots i had to go 10m and change paper target. It was wrong:) <br>
-So i've created this :) 
-Its not preety but its cheap and it works.
-Total cost i would say is around 200PLN which is like 50$.
-All you need is : 
-1 good usb camera
-1 computer
-1 10m usb cable 
-1 used/dead ink printer
-1 arduino
-power source
-usb hub
-maybe 3d printer for camera mount print - mine its crap
-some electronic and mechanical skills 
+So i've created this :) <br>
+Its not preety but its cheap and it works.<br>
+Total cost i would say is around 200PLN which is like 50$.<br>
+All you need is : <br>
+1 good usb camera<br>
+1 computer<br>
+1 10m usb cable <br>
+1 used/dead ink printer<br>
+1 arduino<br>
+power source<br>
+usb hub<br>
+maybe 3d printer for camera mount print - mine its crap<br>
+some electronic and mechanical skills <br>
 
 
 
-I have no time to develop it further ... maybe some of you will :) 
-If somebody has some questions please let me know , feel free to use it privately 
-Of course everything is in Polish :) 
+I have no time to develop it further ... maybe some of you will :) <br>
+If somebody has some questions please let me know , feel free to use it privately <br>
+Of course everything is in Polish :) <br>
 
-Details: 
-It uses webcam => grabs images => process them(with emgucv library) => show result on screen => scroll paper on target => repeat
-
-
-About processing library ... i completly dont know 
+Details: <br>
+It uses webcam => grabs images => process them(with emgucv library) => show result on screen => scroll paper on target => repeat<br>
 
 
-BidaSius looks like this :
-Screen
+About processing library ... i completly dont know <br>
+
+
+BidaSius looks like this :<br>
+Screen<br>
 ![](https://github.com/BlasterBB/BidaSius/raw/wpierwUstawienia/Images/screen.png)
-FronView
+FronView<br>
 ![](https://github.com/BlasterBB/BidaSius/raw/wpierwUstawienia/Images/top.jpg)
-SideView
+SideView<br>
 ![](https://github.com/BlasterBB/BidaSius/blob/wpierwUstawienia/Images/side.jpg)
-Parts
+Parts<br>
 ![](https://github.com/BlasterBB/BidaSius/blob/wpierwUstawienia/Images/parts.jpg)
 
 
