@@ -1,6 +1,6 @@
 BidaSius
 
-I'm training ISSF 10m air pistol and i train at home - so mostly after 10shots i had to go 10m and change paper target. It was wrong:) 
+I'm training ISSF 10m air pistol and i train at home - so mostly after 10shots i had to go 10m and change paper target. It was wrong:) <br>
 So i've created this :) 
 Its not preety but its cheap and it works.
 Total cost i would say is around 200PLN which is like 50$.
