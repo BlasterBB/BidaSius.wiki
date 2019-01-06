@@ -13,5 +13,5 @@ All you need is :
 some electronic and mechanical skills 
 
 Mine looks like this :
-
+![](https://github.com/BlasterBB/BidaSius/raw/wpierwUstawienia/Images/screen.png)
 
